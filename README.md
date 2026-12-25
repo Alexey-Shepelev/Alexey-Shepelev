@@ -1,10 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Alexey
 ==============================================================================================================================
 
-Python developer
-----------------
 
-About me: in my life I always have two passions - its the "sea" and "IT". Вespite the fact that at the beginning of my professional career, I chose the "sea" wherever I worked in the maritime specialty, I was always interested in the use of IT technologies in my work: I administered company computers, automated work using MS Office programs, supported and created company websites. Currently I am studying the Python developer program on Hexlet and I am trying to develop my skills as a back-end developer on my own.
 
 * 🌍  I'm based in Saint-Petersburg, Russia
 * ✉️  You can contact me at [alexey.sailor@gmail.com](mailto:alexey.sailor@gmail.com)
